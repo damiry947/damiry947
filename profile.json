@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "login": "damiry947",
+  "seed": "#AC5B84",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Привет, я",
+    "name": "",
+    "subtitle": "Я создаю небольшие полезные инструменты.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Yesk"
+      },
+      {
+        "icon": "code",
+        "label": "Python"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Linux"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Windows"
+      }
+    ]
+  },
+  "about": {
+    "title": "Обо мне",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Разработчик и дизайнер"
+      },
+      {
+        "icon": "code",
+        "label": "В основном frontend"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Стек",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:cplusplus",
+            "label": "C"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "Php"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Pyhton"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "KotOS",
+      "ToOffice",
+      "WAW",
+      "hellotopython"
+    ],
+    "overrides": {
+      "KotOS": {
+        "icon": "desktop_windows",
+        "text": "Операционая система с собственным ядром."
+      }
+    },
+    "empty": "Описания пока нет.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Активность на GitHub",
+    "stars": "Заработанные звёзды",
+    "contributions": "Контрибютерство",
+    "repos": "Публичные репозитории",
+    "followers": "Подписчики",
+    "calendar": "Последний 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "Языки программирования в моих репозиториях",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Самый длинный в этом году",
+    "days": "Дня"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/damiry947"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/damiry947"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Мой сайт",
+        "url": "https://damiry947.ru",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "Все репозитории",
+        "url": "https://github.com/damiry947?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
