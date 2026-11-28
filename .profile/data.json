@@ -1,0 +1,335 @@
+{
+ "key": "9134c555",
+ "stars": 12,
+ "contributions": 121,
+ "repos": 16,
+ "followers": 4,
+ "languages": [
+  [
+   "C",
+   103338
+  ],
+  [
+   "Java",
+   61168
+  ],
+  [
+   "HTML",
+   53076
+  ],
+  [
+   "Assembly",
+   10809
+  ],
+  [
+   "Python",
+   1889
+  ],
+  [
+   "Linker Script",
+   973
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 28,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "KotOS",
+   "url": "https://github.com/damiry947/KotOS",
+   "text": "Операционая система с собственным ядром.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "operating-system",
+    "kotos"
+   ]
+  },
+  {
+   "name": "WAW",
+   "url": "https://github.com/damiry947/WAW",
+   "text": "WAW (Windows and Windows on Windows) - эта штука даёт вам запускать 16 и 8 битные программы!",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ToOffice",
+   "url": "https://github.com/damiry947/ToOffice",
+   "text": "OpenSource проект! ToOffice - открывает Microsoft Office в Linux Mint.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "open-source"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "ToOffice",
+   "url": "https://github.com/damiry947/ToOffice",
+   "text": "OpenSource проект! ToOffice - открывает Microsoft Office в Linux Mint.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "open-source"
+   ]
+  },
+  {
+   "name": "README.md",
+   "url": "https://github.com/damiry947/README.md",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "telestream",
+   "url": "https://github.com/damiry947/telestream",
+   "text": "The teleflow library is written specifically for the Golang (Go) programming language.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MinGW64_Global_Setup",
+   "url": "https://github.com/damiry947/MinGW64_Global_Setup",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LokalChat-Pro",
+   "url": "https://github.com/damiry947/LokalChat-Pro",
+   "text": "LokalChat Pro - Чат в котором можно быстро передавать сообщения в локальной сети",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "WAW",
+   "url": "https://github.com/damiry947/WAW",
+   "text": "WAW (Windows and Windows on Windows) - эта штука даёт вам запускать 16 и 8 битные программы!",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "fhfhfhfh",
+   "url": "https://github.com/damiry947/fhfhfhfh",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "javas-organization.github.io",
+   "url": "https://github.com/damiry947/javas-organization.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Java-An-app-about-space-Android_APP",
+   "url": "https://github.com/damiry947/Java-An-app-about-space-Android_APP",
+   "text": "-",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Java-An-app-about-space",
+   "url": "https://github.com/damiry947/Java-An-app-about-space",
+   "text": "Java приложение это моя игра про космос",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Java-application",
+   "url": "https://github.com/damiry947/Java-application",
+   "text": "-",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Window_frame",
+   "url": "https://github.com/damiry947/Window_frame",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "lokal-hub",
+   "url": "https://github.com/damiry947/lokal-hub",
+   "text": "Lokal.Host - локальный хаб с играми и чатом",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "damiry947",
+   "url": "https://github.com/damiry947/damiry947",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "KotOS",
+   "url": "https://github.com/damiry947/KotOS",
+   "text": "Операционая система с собственным ядром.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "operating-system",
+    "kotos"
+   ]
+  },
+  {
+   "name": "hellotopython",
+   "url": "https://github.com/damiry947/hellotopython",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
