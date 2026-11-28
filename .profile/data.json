@@ -1,13 +1,13 @@
 {
- "key": "9a27a2b4",
- "stars": 12,
- "contributions": 122,
- "repos": 16,
+ "key": "ece4a6b6",
+ "stars": 15,
+ "contributions": 125,
+ "repos": 15,
  "followers": 4,
  "languages": [
   [
    "C",
-   103338
+   162476
   ],
   [
    "Java",
@@ -19,7 +19,7 @@
   ],
   [
    "Assembly",
-   10809
+   13991
   ],
   [
    "Python",
@@ -137,7 +137,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 13,
     "day": 28,
     "today": true
    }
@@ -153,7 +153,7 @@
    "url": "https://github.com/damiry947/KotOS",
    "text": "Операционая система с собственным ядром.",
    "fork": false,
-   "stars": 0,
+   "stars": 2,
    "language": "C",
    "topics": [
     "operating-system",
@@ -183,6 +183,36 @@
  ],
  "all": [
   {
+   "name": "KotOS",
+   "url": "https://github.com/damiry947/KotOS",
+   "text": "Операционая система с собственным ядром.",
+   "fork": false,
+   "stars": 2,
+   "language": "C",
+   "topics": [
+    "operating-system",
+    "kotos"
+   ]
+  },
+  {
+   "name": "damiry947",
+   "url": "https://github.com/damiry947/damiry947",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hellotopython",
+   "url": "https://github.com/damiry947/hellotopython",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "ToOffice",
    "url": "https://github.com/damiry947/ToOffice",
    "text": "OpenSource проект! ToOffice - открывает Microsoft Office в Linux Mint.",
@@ -192,15 +222,6 @@
    "topics": [
     "open-source"
    ]
-  },
-  {
-   "name": "README.md",
-   "url": "https://github.com/damiry947/README.md",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": []
   },
   {
    "name": "telestream",
@@ -299,36 +320,6 @@
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "damiry947",
-   "url": "https://github.com/damiry947/damiry947",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "KotOS",
-   "url": "https://github.com/damiry947/KotOS",
-   "text": "Операционая система с собственным ядром.",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": [
-    "operating-system",
-    "kotos"
-   ]
-  },
-  {
-   "name": "hellotopython",
-   "url": "https://github.com/damiry947/hellotopython",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   }
  ]
