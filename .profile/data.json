@@ -1,6 +1,6 @@
 {
- "key": "1e7358a4",
- "stars": 15,
+ "key": "a647e846",
+ "stars": 30,
  "contributions": 169,
  "repos": 16,
  "followers": 4,
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   1889
+   8280
   ],
   [
    "Linker Script",
@@ -129,9 +129,13 @@
    {
     "c": 1,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -157,7 +161,7 @@
    "url": "https://github.com/damiry947/WAW",
    "text": "WAW (Windows and Windows on Windows) - эта штука даёт вам запускать 16 и 8 битные программы!",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -166,7 +170,7 @@
    "url": "https://github.com/damiry947/ToOffice",
    "text": "OpenSource проект! ToOffice - открывает Microsoft Office в Linux Mint.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Shell",
    "topics": [
     "open-source"
@@ -174,6 +178,24 @@
   }
  ],
  "all": [
+  {
+   "name": "recovery-grub",
+   "url": "https://github.com/damiry947/recovery-grub",
+   "text": "Эта утилита восстанавливает ваш grub а то иначе будет не grub а гроб",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "damiry947",
+   "url": "https://github.com/damiry947/damiry947",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "KotOS",
    "url": "https://github.com/damiry947/KotOS",
@@ -187,20 +209,11 @@
    ]
   },
   {
-   "name": "damiry947",
-   "url": "https://github.com/damiry947/damiry947",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "hellotopython",
    "url": "https://github.com/damiry947/hellotopython",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -209,7 +222,7 @@
    "url": "https://github.com/damiry947/ToOffice",
    "text": "OpenSource проект! ToOffice - открывает Microsoft Office в Linux Mint.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Shell",
    "topics": [
     "open-source"
@@ -220,7 +233,7 @@
    "url": "https://github.com/damiry947/telestream",
    "text": "The teleflow library is written specifically for the Golang (Go) programming language.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -229,7 +242,7 @@
    "url": "https://github.com/damiry947/MinGW64_Global_Setup",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -238,7 +251,7 @@
    "url": "https://github.com/damiry947/LokalChat-Pro",
    "text": "LokalChat Pro - Чат в котором можно быстро передавать сообщения в локальной сети",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -247,7 +260,7 @@
    "url": "https://github.com/damiry947/WAW",
    "text": "WAW (Windows and Windows on Windows) - эта штука даёт вам запускать 16 и 8 битные программы!",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -256,7 +269,7 @@
    "url": "https://github.com/damiry947/fhfhfhfh",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -265,7 +278,7 @@
    "url": "https://github.com/damiry947/javas-organization.github.io",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "HTML",
    "topics": []
   },
@@ -274,7 +287,7 @@
    "url": "https://github.com/damiry947/Java-An-app-about-space-Android_APP",
    "text": "-",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Java",
    "topics": []
   },
@@ -283,7 +296,7 @@
    "url": "https://github.com/damiry947/Java-An-app-about-space",
    "text": "Java приложение это моя игра про космос",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Java",
    "topics": []
   },
@@ -292,7 +305,16 @@
    "url": "https://github.com/damiry947/Java-application",
    "text": "-",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "lokal-hub",
+   "url": "https://github.com/damiry947/lokal-hub",
+   "text": "Lokal.Host - локальный хаб с играми и чатом",
+   "fork": false,
+   "stars": 2,
    "language": null,
    "topics": []
   },
@@ -301,26 +323,8 @@
    "url": "https://github.com/damiry947/Window_frame",
    "text": "",
    "fork": true,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "lokal-hub",
-   "url": "https://github.com/damiry947/lokal-hub",
-   "text": "Lokal.Host - локальный хаб с играми и чатом",
-   "fork": false,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "recovery-grub",
-   "url": "https://github.com/damiry947/recovery-grub",
-   "text": "Эта утилита восстанавливает ваш grub а то иначе будет не grub а гроб",
-   "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Python",
    "topics": []
   }
  ]
